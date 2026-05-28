@@ -217,11 +217,12 @@ ul {
 footer {
   text-align: center;
   padding: 30px;
-  background: #1d5b22;
+  background: var(--hero-overlay);
+  color: white;
 }
 
 footer p {
-  color: white;
+  color: rgba(255,255,255,.92);
   margin: 0;
 }
 
